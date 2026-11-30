@@ -1,0 +1,269 @@
+{
+  "info": {
+    "name": "Мережне програмування – Лаба 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Завдання 2 – Hello World",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": []
+        }
+      }
+    },
+    {
+      "name": "Завдання 3 – статичний курс з параметрами",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency?key=value",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": "value"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 4 – JSON",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 4 – XML",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/xml"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 4 – текст (без заголовка)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 5a – курс НБУ на сьогодні",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency?today",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ],
+          "query": [
+            {
+              "key": "today",
+              "value": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 5b – курс НБУ на вчора",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency?yesterday",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ],
+          "query": [
+            {
+              "key": "yesterday",
+              "value": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 5 – вчора у JSON",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/currency?yesterday",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "currency"
+          ],
+          "query": [
+            {
+              "key": "yesterday",
+              "value": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Завдання 6 – POST текст",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "text/plain"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8000/messages",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "messages"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "Привіт, сервере!",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Завдання 6 – перегляд збереженого",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/messages",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "messages"
+          ]
+        }
+      }
+    }
+  ]
+}

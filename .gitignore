@@ -1,0 +1,13 @@
+# Дані, що створює сервер під час роботи
+messages.txt
+messages.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
